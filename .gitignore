@@ -1,0 +1,14 @@
+# build files
+*.elf
+*.bin
+*.o
+*.map
+
+*.gdb_history
+
+# temp
+*.log
+
+# editor
+*.swp
+*.swo
